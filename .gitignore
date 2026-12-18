@@ -1,0 +1,5 @@
+# compiled binaries
+elevator_simulator
+elevator_simulator_tsan
+*.o
+.DS_Store
